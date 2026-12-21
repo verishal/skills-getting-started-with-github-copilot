@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Mergington WebApp",
+			"type": "shell",
+			"command": "pip install -r requirements.txt && uvicorn src.app:app --reload --reload-include 'src/static/*'",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
